@@ -13,7 +13,7 @@ The platform consists of 4 moving parts:
 - Frontend application
 - Hosted Database
 - Hosted Application API
-- Hosted Microservices
+- Hosted Microservices (listed above)
 
 The Frontend application will be any custom implementation of the services. The required interfaces (data architecture of the application API) will be the only restriction to the developer.
 
