@@ -1,4 +1,4 @@
-Welcome to the wiki!
+﻿Welcome to the wiki!
 
 The Software Platform is a way for local businesses to register with a central
 authority ”the platform” and sell their merchandise to registered customers by delivering the products to
@@ -27,3 +27,5 @@ The Frontend application will be any custom implementation of the services. The 
 The database will be restricted access only to the microservices.
 
 The Application API will handle requests between the Frontend and the microservices.
+
+This is a test.
